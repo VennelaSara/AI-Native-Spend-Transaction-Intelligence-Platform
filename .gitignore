@@ -1,0 +1,62 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment files
+.env
+*.env
+
+# VSCode settings
+.vscode/
+
+# PyCharm settings
+.idea/
+
+# Python virtual environments
+venv/
+env/
+.venv/
+
+# Logs
+*.log
+logs/
+*.out
+
+# SQLite (if used for local testing)
+*.db
+*.sqlite3
+
+# Docker
+docker-compose.override.yml
+**/docker/.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Pytest / Coverage
+.coverage
+htmlcov/
+.tox/
+.nox/
+.pytest_cache/
+.cache/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Distribution / Packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# IDE project files
+*.sublime-project
+*.sublime-workspace
